@@ -679,7 +679,43 @@
       "date": "2026-12-05",
       "category": "Autre",
       "pointed": true
+    },
+    {
+      "id": "1795955739565",
+      "title": "Livret A",
+      "amount": 450,
+      "type": "income",
+      "date": "2026-11-29",
+      "category": "Placement",
+      "pointed": true
+    },
+    {
+      "id": "1795955762918",
+      "title": "Compte bitstack",
+      "amount": 450,
+      "type": "expense",
+      "date": "2026-11-29",
+      "category": "Autre",
+      "pointed": true
+    },
+    {
+      "id": "1795955780714",
+      "title": "Flo",
+      "amount": 110,
+      "type": "income",
+      "date": "2026-11-29",
+      "category": "Salaire / Revenu",
+      "pointed": true
+    },
+    {
+      "id": "1795955800623",
+      "title": "Livret A",
+      "amount": 110,
+      "type": "expense",
+      "date": "2026-11-29",
+      "category": "Placement",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-11-28T14:00:37.146Z"
+  "lastUpdate": "2026-11-29T12:36:57.548Z"
 }
