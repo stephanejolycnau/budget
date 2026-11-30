@@ -715,7 +715,16 @@
       "date": "2026-11-29",
       "category": "Placement",
       "pointed": true
+    },
+    {
+      "id": "1796037574265",
+      "title": "Fresh",
+      "amount": 12.5,
+      "type": "expense",
+      "date": "2026-12-05",
+      "category": "Alimentation / Courses",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-11-29T12:37:07.852Z"
+  "lastUpdate": "2026-11-30T11:19:58.577Z"
 }
