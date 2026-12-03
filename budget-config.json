@@ -658,7 +658,7 @@
       "title": "Super U",
       "amount": 3.9,
       "type": "expense",
-      "date": "2026-12-01",
+      "date": "2026-12-05",
       "category": "Transport / Carburant",
       "pointed": true
     },
@@ -719,7 +719,7 @@
     {
       "id": "1796037574265",
       "title": "Fresh",
-      "amount": 12.5,
+      "amount": 11.74,
       "type": "expense",
       "date": "2026-12-05",
       "category": "Alimentation / Courses",
@@ -804,7 +804,16 @@
       "category": "Assurance",
       "pointed": true,
       "previsionId": "1794039316683"
+    },
+    {
+      "id": "1796273842778",
+      "title": "Super U",
+      "amount": 3.9,
+      "type": "expense",
+      "date": "2026-12-03",
+      "category": "Autre",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-03T04:50:44.658Z"
+  "lastUpdate": "2026-12-03T04:58:10.555Z"
 }
