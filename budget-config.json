@@ -849,7 +849,16 @@
       "date": "2026-12-05",
       "category": "Placement",
       "pointed": true
+    },
+    {
+      "id": "1796461770512",
+      "title": "Régul",
+      "amount": 78.16,
+      "type": "income",
+      "date": "2026-12-05",
+      "category": "Autre",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-05T09:08:36.674Z"
+  "lastUpdate": "2026-12-05T09:10:01.354Z"
 }
