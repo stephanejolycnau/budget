@@ -840,7 +840,16 @@
       "date": "2026-12-05",
       "category": "Salaire / Revenu",
       "pointed": true
+    },
+    {
+      "id": "1796461662416",
+      "title": "Livret A",
+      "amount": 200,
+      "type": "expense",
+      "date": "2026-12-05",
+      "category": "Placement",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-05T09:07:15.229Z"
+  "lastUpdate": "2026-12-05T09:07:44.464Z"
 }
