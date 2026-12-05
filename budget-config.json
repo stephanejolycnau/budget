@@ -120,7 +120,7 @@
     {
       "id": "1794039509705",
       "title": "ENI",
-      "amount": 101.04,
+      "amount": 90.09,
       "type": "expense",
       "day": 5,
       "category": "Factures / Énergie",
@@ -815,7 +815,7 @@
       "pointed": true
     },
     {
-      "id": "1796461462087",
+      "id": "1796461610213",
       "title": "Bitstack",
       "amount": 1,
       "type": "expense",
@@ -824,7 +824,7 @@
       "pointed": true
     },
     {
-      "id": "1796461476774",
+      "id": "1796461621765",
       "title": "Flo",
       "amount": 425,
       "type": "income",
@@ -833,23 +833,14 @@
       "pointed": true
     },
     {
-      "id": "1796461488041",
+      "id": "1796461632584",
       "title": "Axel",
       "amount": 70,
       "type": "income",
       "date": "2026-12-05",
       "category": "Salaire / Revenu",
       "pointed": true
-    },
-    {
-      "id": "1796461548216",
-      "title": "Livret A",
-      "amount": 200,
-      "type": "expense",
-      "date": "2026-12-05",
-      "category": "Placement",
-      "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-05T09:05:58.798Z"
+  "lastUpdate": "2026-12-05T09:07:15.229Z"
 }
