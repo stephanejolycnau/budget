@@ -860,7 +860,7 @@
       "pointed": true
     },
     {
-      "id": "1796536203233",
+      "id": "1796536270905",
       "title": "Flo",
       "amount": 1000,
       "type": "income",
@@ -869,7 +869,7 @@
       "pointed": true
     },
     {
-      "id": "1796536221071",
+      "id": "1796536285032",
       "title": "Livret A",
       "amount": 1000,
       "type": "expense",
@@ -878,5 +878,5 @@
       "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-06T05:50:26.644Z"
+  "lastUpdate": "2026-12-06T05:51:28.927Z"
 }
