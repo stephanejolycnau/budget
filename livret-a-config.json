@@ -48,7 +48,14 @@
       "amount": 1000,
       "type": "deposit",
       "date": "2026-12-06"
+    },
+    {
+      "id": "1796581311260",
+      "title": "Compte courant",
+      "amount": 15,
+      "type": "withdrawal",
+      "date": "2026-12-06"
     }
   ],
-  "lastUpdate": "2026-12-06T05:47:46.445Z"
+  "lastUpdate": "2026-12-06T18:21:56.548Z"
 }
