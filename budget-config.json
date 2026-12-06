@@ -878,8 +878,8 @@
       "pointed": true
     },
     {
-      "id": "1796581275120",
-      "title": "Livret A",
+      "id": "1796581340717",
+      "title": "Compte courant",
       "amount": 15,
       "type": "income",
       "date": "2026-12-06",
@@ -887,7 +887,7 @@
       "pointed": true
     },
     {
-      "id": "1796581286262",
+      "id": "1796581351404",
       "title": "Axel",
       "amount": 65,
       "type": "expense",
@@ -896,5 +896,5 @@
       "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-06T18:21:34.301Z"
+  "lastUpdate": "2026-12-06T18:22:38.217Z"
 }
