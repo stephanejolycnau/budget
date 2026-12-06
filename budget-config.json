@@ -858,7 +858,25 @@
       "date": "2026-12-05",
       "category": "Autre",
       "pointed": true
+    },
+    {
+      "id": "1796536203233",
+      "title": "Flo",
+      "amount": 1000,
+      "type": "income",
+      "date": "2026-12-06",
+      "category": "Salaire / Revenu",
+      "pointed": true
+    },
+    {
+      "id": "1796536221071",
+      "title": "Livret A",
+      "amount": 1000,
+      "type": "expense",
+      "date": "2026-12-06",
+      "category": "Placement",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-06T05:46:43.944Z"
+  "lastUpdate": "2026-12-06T05:50:26.644Z"
 }
