@@ -876,7 +876,25 @@
       "date": "2026-12-06",
       "category": "Placement",
       "pointed": true
+    },
+    {
+      "id": "1796581275120",
+      "title": "Livret A",
+      "amount": 15,
+      "type": "income",
+      "date": "2026-12-06",
+      "category": "Placement",
+      "pointed": true
+    },
+    {
+      "id": "1796581286262",
+      "title": "Axel",
+      "amount": 65,
+      "type": "expense",
+      "date": "2026-12-06",
+      "category": "Alimentation / Courses",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-06T05:51:28.927Z"
+  "lastUpdate": "2026-12-06T18:21:34.301Z"
 }
