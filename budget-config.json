@@ -86,7 +86,7 @@
       "title": "Placement PER - BPCE Vie",
       "amount": 100,
       "type": "expense",
-      "day": 3,
+      "day": 7,
       "category": "Placement",
       "order": 10
     },
@@ -95,7 +95,7 @@
       "title": "Placement BPCE Vie",
       "amount": 104.04,
       "type": "expense",
-      "day": 3,
+      "day": 7,
       "category": "Placement",
       "order": 11
     },
@@ -120,9 +120,9 @@
     {
       "id": "1794039509705",
       "title": "ENI",
-      "amount": 101.04,
+      "amount": 99.09,
       "type": "expense",
-      "day": 5,
+      "day": 7,
       "category": "Factures / Énergie",
       "order": 14
     },
@@ -131,7 +131,7 @@
       "title": "UNEO",
       "amount": 3.28,
       "type": "expense",
-      "day": 5,
+      "day": 7,
       "category": "Santé",
       "order": 15
     },
@@ -140,7 +140,7 @@
       "title": "Crédit CE",
       "amount": 134.04,
       "type": "expense",
-      "day": 6,
+      "day": 7,
       "category": "Crédit",
       "order": 16
     },
@@ -894,7 +894,57 @@
       "date": "2026-12-06",
       "category": "Alimentation / Courses",
       "pointed": true
+    },
+    {
+      "id": "1796643141256",
+      "title": "Crédit CE",
+      "amount": 134.04,
+      "type": "expense",
+      "date": "2026-12-07",
+      "category": "Crédit",
+      "pointed": true,
+      "previsionId": "1794039551729"
+    },
+    {
+      "id": "1796643144789",
+      "title": "ENI",
+      "amount": 99.09,
+      "type": "expense",
+      "date": "2026-12-07",
+      "category": "Factures / Énergie",
+      "pointed": true,
+      "previsionId": "1794039509705"
+    },
+    {
+      "id": "1796643145511",
+      "title": "UNEO",
+      "amount": 3.28,
+      "type": "expense",
+      "date": "2026-12-07",
+      "category": "Santé",
+      "pointed": true,
+      "previsionId": "1794039528801"
+    },
+    {
+      "id": "1796643148725",
+      "title": "Placement BPCE Vie",
+      "amount": 104.04,
+      "type": "expense",
+      "date": "2026-12-07",
+      "category": "Placement",
+      "pointed": true,
+      "previsionId": "1794039364510"
+    },
+    {
+      "id": "1796643150902",
+      "title": "Placement PER - BPCE Vie",
+      "amount": 100,
+      "type": "expense",
+      "date": "2026-12-07",
+      "category": "Placement",
+      "pointed": true,
+      "previsionId": "1794039342924"
     }
   ],
-  "lastUpdate": "2026-12-06T18:22:38.217Z"
+  "lastUpdate": "2026-12-07T11:32:41.231Z"
 }
