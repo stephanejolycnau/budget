@@ -944,7 +944,25 @@
       "category": "Placement",
       "pointed": true,
       "previsionId": "1794039342924"
+    },
+    {
+      "id": "1796643195718",
+      "title": "Cnmss",
+      "amount": 13.02,
+      "type": "income",
+      "date": "2026-12-07",
+      "category": "Santé",
+      "pointed": true
+    },
+    {
+      "id": "1796643220582",
+      "title": "Mutuelle Uneo",
+      "amount": 38.98,
+      "type": "income",
+      "date": "2026-12-07",
+      "category": "Santé",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-07T11:32:41.231Z"
+  "lastUpdate": "2026-12-07T11:33:47.919Z"
 }
