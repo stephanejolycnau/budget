@@ -908,7 +908,7 @@
     {
       "id": "1796643144789",
       "title": "ENI",
-      "amount": 99.09,
+      "amount": 90.09,
       "type": "expense",
       "date": "2026-12-07",
       "category": "Factures / Énergie",
@@ -964,5 +964,5 @@
       "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-07T11:34:25.265Z"
+  "lastUpdate": "2026-12-08T03:48:55.277Z"
 }
