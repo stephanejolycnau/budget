@@ -962,7 +962,44 @@
       "date": "2026-12-07",
       "category": "Santé",
       "pointed": true
+    },
+    {
+      "id": "1796967076490",
+      "title": "BPCE Vie - Assurance vie",
+      "amount": 9.39,
+      "type": "expense",
+      "date": "2026-12-09",
+      "category": "Assurance",
+      "pointed": true,
+      "previsionId": "1794039387745"
+    },
+    {
+      "id": "1796967160547",
+      "title": "Axel",
+      "amount": 80,
+      "type": "income",
+      "date": "2026-12-08",
+      "category": "Salaire / Revenu",
+      "pointed": true
+    },
+    {
+      "id": "1796967185382",
+      "title": "Flo",
+      "amount": 100,
+      "type": "income",
+      "date": "2026-12-09",
+      "category": "Salaire / Revenu",
+      "pointed": true
+    },
+    {
+      "id": "1796967213024",
+      "title": "Livret A",
+      "amount": 180,
+      "type": "expense",
+      "date": "2026-12-09",
+      "category": "Placement",
+      "pointed": true
     }
   ],
-  "lastUpdate": "2026-12-08T03:49:19.098Z"
+  "lastUpdate": "2026-12-11T05:33:39.789Z"
 }
