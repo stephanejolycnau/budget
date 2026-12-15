@@ -999,7 +999,17 @@
       "date": "2026-12-09",
       "category": "Placement",
       "pointed": true
+    },
+    {
+      "id": "1797357615002",
+      "title": "Assurance 206 Catherine",
+      "amount": 15.57,
+      "type": "income",
+      "date": "2026-12-15",
+      "category": "Assurance",
+      "pointed": true,
+      "previsionId": "1794039635698"
     }
   ],
-  "lastUpdate": "2026-12-11T05:33:39.789Z"
+  "lastUpdate": "2026-12-15T18:00:35.755Z"
 }
